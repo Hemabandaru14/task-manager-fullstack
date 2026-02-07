@@ -1,8 +1,8 @@
 # Task Manager – Full Stack Project
 
 ## Description
-I developed a simple full-stack Task Manager web application 
-The application allows users to add tasks through a frontend interface, and the data is processed by a backend API.
+I developed a simple full-stack Task Manager web application.
+This application allows users to add tasks through a frontend interface, and the data is processed by a backend API.
 
 ## Tech Stack
 - Frontend: HTML, JavaScript  
