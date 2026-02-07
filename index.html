@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager</title>
+</head>
+<body>
+
+<h2>Task Manager</h2>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add Task</button>
+
+<script>
+function addTask() {
+  const task = document.getElementById("taskInput").value;
+  console.log("Button clicked:", task);
+
+  fetch("http://127.0.0.1:5000/add-task", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ task: task })
+  })
+  .then(response => response.json())
+  .then(data => {
+    alert("Task Added Successfully");
+  })
+  .catch(error => {
+    alert("Error connecting to backend");
+    console.error(error);
+  });
+}
+</script>
+
+</body>
+</html>
